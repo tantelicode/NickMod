@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "nick",
+  "version": "${version}",
+  "name": "Nick",
+  "description": "Change the name shown above your head and in chat with /nick.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.nick.NickMod"]
+  },
+  "mixins": ["nick.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.1",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
